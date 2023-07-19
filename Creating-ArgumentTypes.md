@@ -1,0 +1,2 @@
+This one is simple, just do what you would normally do for an ArgumentType, and then make sure it implements AbstractedArgumentType before you try to use it in a WrappedArgumentType.
+* AbstractedArgumentType comes with one method, which abstractly references the method call to reach your own return for an argument. Say I am a PBEffectArgument, and I want to get a PBEffect from my argument, but don't want to manually reference the method call. I can just implement getArgument and return getEffect from my PBEffectArgument.
