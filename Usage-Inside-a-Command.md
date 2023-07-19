@@ -13,7 +13,8 @@ ArgumentName is a class added by BrigadierOpts, used in logic for parsing argume
 
 ## Example:
 ```java
-new ArgumentName("foo", false, false, PBEffect::getEffect);```
+new ArgumentName("foo", false, false, PBEffect::getEffect);
+```
 
 ***
 
