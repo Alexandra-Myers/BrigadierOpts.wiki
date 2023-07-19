@@ -11,9 +11,13 @@ Once you have the mod in your development environment, you can begin using it.
 
 ArgumentName is a class added by BrigadierOpts, used in logic for parsing arguments. ArgumentName consists of several different pieces of information, such as the name of the argument, whether or not the argument is required (all possible outcomes will have required arguments defined first), and whether it is literal (important for defining different "branches" of the command, and are always considered required).
 
+***
+
 # Branches? This isn't a tree!
 
 ArgumentBranches are a way of automatically generating different branching "paths" of the command, based off of the literals. Branches cannot extend off of non-literal arguments. As mentioned before, Branches are defined using a non-abstract method which, by default, just sets all of the ArgumentNames' branches to the default branch, ArgumentBranch.DEFAULT. You do not have to override this method unless you absolutely need to.
+
+***
 
 # Wrapping things up!
 
