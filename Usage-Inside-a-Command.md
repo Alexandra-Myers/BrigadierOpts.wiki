@@ -1,0 +1,6 @@
+Once you have the mod in your development environment, you can begin using it.
+* To create a new BrigOpts command, you need to create a class that extends ExpectingCommand, the base class for all BrigadierOpts commands.
+* For the constructor, it needs to take in a vanilla CommandDispatcher<CommandSource> like a normal command.
+* You need to define the abstract methods that define the command permission level, command name, and command arguments (map of ArgumentNames to WrappedArgumentTypes).
+* The other abstract method you need to implement is called `execute(CommandSource commandSource, Map<ArgumentName, Object> arguments)`
+* This method defines the functionality of the command. You get the CommandSource as well as a map between all of your ArgumentNames and actual argument values. Arguments not passed in by the user will not be in this map, so you can use the presence of an ArgumentName to see if the value is actually there before you try to get it. The Objects inside of the map should be able to be safely cast to the output class of your appropriate ArgumentType<>.
